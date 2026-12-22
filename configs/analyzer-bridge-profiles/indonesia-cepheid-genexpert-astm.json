@@ -7,7 +7,6 @@
     "displayName": "Cepheid GeneXpert (ASTM Mode), Indonesia",
     "confidence": "MEDIUM"
   },
-  "analyzer_name": "Cepheid GeneXpert (ASTM Mode)",
   "manufacturer": "Cepheid",
   "model": "GeneXpert",
   "category": "MOLECULAR",
@@ -42,9 +41,7 @@
     "supports_lis_initiated": true
   },
   "capabilities": {
-    "inboundResults": true,
-    "outboundOrders": true,
-    "connectionTest": true
+    "outboundOrders": true
   },
   "default_test_mappings": [
     {
@@ -1065,7 +1062,6 @@
     "dataFlow": "RESULTS_ONLY",
     "connectionRole": "SERVER",
     "transport": "TCP/IP",
-    "aggregationMode": "PER_MESSAGE",
     "extractionOverrides": {
       "resultRecordSelection": {
         "mode": "ALL"
@@ -1092,8 +1088,6 @@
         "specimenDescriptor": "O.16"
       }
     },
-    "flagMappings": {},
-    "transforms": {},
     "numberFormat": "."
   },
   "connectionFields": [
