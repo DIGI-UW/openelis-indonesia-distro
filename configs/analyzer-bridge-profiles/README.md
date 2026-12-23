@@ -23,12 +23,13 @@ aside file" with the reason, and the other profiles still load.
 
 ## Cepheid GeneXpert (ASTM Mode), Indonesia
 
-`indonesia-cepheid-genexpert-astm.json` is the GeneXpert profile shipped with Bridge 3.6.0,
+`indonesia-cepheid-genexpert-astm.json` is for Bridge 3.8.0 or later. An earlier Bridge refuses it,
+because it no longer carries the settings 3.8.0 removed. It is the Bridge's own GeneXpert profile
 with these changes for Indonesia:
 
 - **Xpert MTB/RIF Ultra.** Ultra names its main results `MTB`, `MTB Trace` and
   `RIF Resistance`, as GeneXpert field messages show. `MTB Trace` and `RIF Resistance` are added.
-  Bridge 3.6.0 or later reads these names (OGC-1791).
+  The Bridge reads these names (OGC-1791).
 - **Rifampicin resistance** uses LOINC 46244-0, the code of Jakarta's Rifampin Resistance test,
   so `RIF` and `RIF Resistance` map to it without manual mapping.
 - **`MTB Trace` has no default test.** It carries an Indonesia code that no test has, so it
